@@ -16,8 +16,15 @@ let = create variables (local scoop)
 
 var = create variables (global)
 
+## Array Functions:
+* map: create new array with the values of the original array and you can add more
+
+
 const = create constant
 
 ## Functions and arrow functions
 * function :          hello(){ //code }
 * arrow functions :       ()=>{  //code }
+
+## Destructuring 
+const [firsName,lastName] = ["Max","Rodriguez"]
