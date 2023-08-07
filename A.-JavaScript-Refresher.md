@@ -28,3 +28,7 @@ const = create constant
 
 ## Destructuring 
 const [firsName,lastName] = ["Max","Rodriguez"]
+const {name,lastName} = {
+name:"Max",
+lastName: "Rodriguez"
+}
