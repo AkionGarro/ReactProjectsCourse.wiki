@@ -32,3 +32,10 @@ const {name:userName,lastName} = {
 name:"Max",
 lastName: "Rodriguez"
 }
+
+![image](https://github.com/AkionGarro/ReactProjectsCourse/assets/48141593/dadc2b5a-90e5-4640-9c35-3d5787e136d3)
+
+
+## Spreed Operator:
+
+Use ... for pull out the values of the array or the json.
