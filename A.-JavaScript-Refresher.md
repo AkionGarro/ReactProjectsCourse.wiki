@@ -1,9 +1,23 @@
 # Important information
 
-1. Imports and Exports: I learned 3 different ways to import and export using JavaScript.
+## Imports and Exports: I learned 3 different ways to import and export using JavaScript.
  
-2. Differentes types of values: 
+## Differentes types of values: 
 * String
 * Number
 * Boolean
 * Null & undefined 
+* Objects
+
+## In javascript in common: 
+![image](https://github.com/AkionGarro/ReactProjectsCourse/assets/48141593/7ddb3ff1-91b2-48cd-b3e9-be9c0fe84c6f)
+
+let = create variables (local scoop)
+
+var = create variables (global)
+
+const = create constant
+
+## Functions and arrow functions
+* function :          hello(){ //code }
+* arrow functions :       ()=>{  //code }
