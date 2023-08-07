@@ -39,3 +39,8 @@ lastName: "Rodriguez"
 ## Spreed Operator:
 
 Use ... for pull out the values of the array or the json.
+
+
+# Summary:
+[next-gen-js-summary.pdf](https://github.com/AkionGarro/ReactProjectsCourse/files/12271908/next-gen-js-summary.pdf)
+
